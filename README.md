@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# AI-Trip-planner
+AI Trip Planner is an intelligent itinerary planner that creates trips in seconds. Just tell it your destination, and it handles the rest — flights, hotels, and day plans. Discover hidden gems and get personalized travel suggestions powered by AI for a seamless travel experience.
+>>>>>>> e767886919d45e00a87e833856d62d43a2c2c3e7
